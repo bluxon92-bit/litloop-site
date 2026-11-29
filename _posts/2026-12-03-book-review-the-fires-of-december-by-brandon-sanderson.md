@@ -13,7 +13,7 @@ seo:
 
 ![The Fires of December by Brandon Sanderson](https://m.media-amazon.com/images/I/91bdDTnGK0L._SL1500_.jpg)
 
-After finishing the last book I read, Shantaram, I needed a bit of a break. A book palette cleanser, as it were: something lighter and easier, to remind myself of what I love about reading in the first place.
+After finishing the last book I read, [Shantaram](/blog/book-review-shantaram-by-gregory-david-roberts/), I needed a bit of a break. A book palette cleanser, as it were: something lighter and easier, to remind myself of what I love about reading in the first place.
 
 As I often do on these occasions, I picked up a Sanderson. The last of his I read was The Alloy of Law, and I intended to read the sequel. But after a quick search I discovered the man had published six new books since I last dipped my toe into [the Cosmere](/blog/brandon-sanderson-books-in-order/). Tempted by the cover design, I made an impulse decision and picked up The Fires of December instead.
 
