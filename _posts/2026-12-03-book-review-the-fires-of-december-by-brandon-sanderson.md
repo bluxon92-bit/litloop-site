@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Book Review: The Fires of December by Brandon Sanderson"
-date: 2026-12-03
+date: 2026-12-06
 category: Book Reviews
 genre: Fantasy
 image: https://m.media-amazon.com/images/I/91bdDTnGK0L._SL1500_.jpg
@@ -23,11 +23,11 @@ This book, though, is not about Hoid. It is about December. It is written in the
 
 ## The Fires of December: Plot - 5/5
 
-December is an orphan, a woman with a fate that is utterly unextraordinary. But after a chance encounter with Hoid on his travels, she is put on the path to save her world from the resurrection of a great demon.
+December is an orphan, a woman with a fate and life that is utterly... normal. But after a chance encounter with Hoid on his travels, she is put on the path to save her world from the resurrection of a great demon.
 
 Without giving too much away, she takes fate by the hand and tells it sternly to sit down while the adults in the room get on with business.
 
-As with all Sanderson novels, this story has a finely tuned plot with well-placed reveals and unexpected twists, the first delivered at the end of chapter 1. It is exceptionally well paced, and I devoured it in three days despite it being a lengthy novel.
+As with all Sanderson novels, this story has a finely tuned plot with well-placed reveals and unexpected twists, the first delivered at the end of chapter 1. It is exceptionally well-paced, and I devoured it in three days despite it being a lengthy novel.
 
 The ending... chef's kiss and bravo. I'll say no more.
 
