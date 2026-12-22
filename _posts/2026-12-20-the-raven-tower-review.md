@@ -15,9 +15,11 @@ seo:
     - the raven tower second person
 ---
 
+![The Raven Tower by Ann Leckie](https://m.media-amazon.com/images/I/81Ki4KWaMKL._SL1500_.jpg)
+
 *This post contains affiliate links. If you buy through them, Litloop may earn a small commission at no extra cost to you.*
 
-After the science fiction of her Imperial Radch trilogy, Ann Leckie moved into fantasy in 2019 with *The Raven Tower*. It is a standalone of a little over 400 pages with one of the more unusual narrators in the genre: an ancient god, speaking to a human as *you*.
+After the science fiction of her Imperial Radch trilogy, Ann Leckie moved into [fantasy](/blog/fantasy-books-about-magic/) in 2019 with *The Raven Tower*. It is a standalone of a little over 400 pages with one of the more unusual narrators in the genre: an ancient god, speaking to a human as *you*.
 
 ## What Is The Raven Tower About?
 
@@ -25,15 +27,15 @@ The country of Iraden is protected by a god called the Raven, whose will is carr
 
 Eolo, a soldier, serves as aide to Mawat, heir to the Lease. When the two ride into Vastai, Mawat expects to find his father. He finds his uncle Hibal sitting in the seat instead. Eolo sets out to learn what happened, and the more he learns, the more the Raven's Tower seems to be hiding.
 
-The story reaches us through a narrator who is neither of them. A god, the Strength and Patience of the Hill, tells Eolo's story in second person, addressing him directly, and also recounts its own history stretching back millions of years. Gods in this world shape reality by speaking, and what they say has to be true. That rule makes the narrator's careful phrasing part of the plot.
+The story reaches us through a narrator who is neither of them. A god, the Strength and Patience of the Hill, tells Eolo's story in [second person](https://www.writingdeskapp.com/blog/second-person-pov/), addressing him directly, and also recounts its own history stretching back millions of years. Gods in this world shape reality by speaking, and what they say has to be true. That rule makes the narrator's careful phrasing part of the plot.
 
-The central plot is a loose retelling of *Hamlet*, though the narration is entirely Leckie's own.
+The central plot is a loose retelling of *[Hamlet](https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/shakespeares-plays/hamlet/)*, though the narration is entirely Leckie's own.
 
 ## What Works
 
 The voice is the main draw. The god is patient, formal, a little dry and entirely sure of itself, and it sees human affairs from a very long way off. Leckie keeps that voice consistent across hundreds of pages, which is harder than it looks.
 
-The rules for gods give the worldbuilding a firm shape. Because every spoken claim has to hold, the magic works like a system of careful statements, and the cleverness of the book comes from watching those statements used.
+The rules for gods give the [worldbuilding](https://benluxonauthor.com/blog/15-steps-to-fantasy-world-building/) a firm shape. Because every spoken claim has to hold, the magic works like a system of careful statements, and the cleverness of the book comes from watching those statements used.
 
 Eolo anchors the human story. A loyal, observant soldier, Eolo is easy to follow and easy to like, and being addressed as *you* keeps the narrator's attention on him throughout.
 
@@ -57,7 +59,7 @@ Yes, if you like narration that does something unusual and you are happy to let 
 
 **Rating: 4/5**
 
-[Buy The Raven Tower](AFFILIATE_LINK)
+<button data-buy-book data-title="The Raven Tower" data-author="Ann Leckie">Buy The Fifth Season</button>
 
 ### You Might Also Like
 
