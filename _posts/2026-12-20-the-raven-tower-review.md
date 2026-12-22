@@ -64,6 +64,5 @@ Yes, if you like narration that does something unusual and you are happy to let 
 ### You Might Also Like
 
 - [The Fifth Season Review](/blog/the-fifth-season-review/)
-- [This Is How You Lose the Time War Review](/blog/this-is-how-you-lose-the-time-war-review/)
 - [Best Standalone Fantasy Novels](/blog/best-standalone-fantasy-novels/)
 - [The Priory of the Orange Tree Review](/blog/the-priory-of-the-orange-tree-review/)
